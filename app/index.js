@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <div style={styles.container}>
-      <h1 style={styles.title}>🚛 Lorry Transport</h1>
+      <h1 style={styles.title}>🚛 Lorry Transports</h1>
 
       <div style={styles.buttons}>
         <a href="/post" style={styles.button}>Post Requirement</a>
